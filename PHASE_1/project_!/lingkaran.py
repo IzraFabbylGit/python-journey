@@ -1,19 +1,27 @@
 import math as mh
 
-phi = mh.pi
+pi = mh.pi
+
+#Input nilai jari-jari
+r = float(input("MASUKAN NILAI JARI-JARI LINGKARAN dalam cm : "))
 
 # Rumus luas lingkaran
-r = float(input("MASUKAN NILAI JARI-JARI LINGKARAN : "))
-
-A = phi * r**2
-
-print(f"Luas lingkaran dengan jari-jari {r} adalah : {A:.3e}")
-print(f"Luas lingkaran dengan jari-jari {r} adalah : {A:.3g}")
+luas = pi * r**2
+print(f"Luas lingkaran dengan jari-jari {r} adalah : {luas:.3f} cm2")
 
 # Keliling lingkarna
 
-K = 2 * phi * r
-print(f"Luas lingkaran dengan jari-jari {r} adalah : {K:.3f}")
+keliling = 2 * pi * r
+print(f"Keliling lingkaran dengan jari-jari {r} adalah : {keliling:.3f} cm")
+
+# Volume dan luas permukaan bola
+
+vol_bola = 4/3 * pi * r**3
+print(f"Volume bola dengan jari-jari {r} adalah : {vol_bola:.3f} cm3")
+
+luas_permukaan_bola = 4 * pi * r**2
+print(f"Luas permukaan bola dengan jari-jari {r} adalah : {luas_permukaan_bola:.3f} cm2")
+
 
 
 """Note 
