@@ -1,5 +1,16 @@
-import numpy as np 
+import math as mh
 
-a = np.array([['Nasi', "bubur", "mie ayam",], [4, 5, 6]])
+phi = mh.pi
 
-print(a)
+# Rumus luas lingkaran 
+r = float(input("MASUKAN NILAI JARI-JARI LINGKARAN : "))
+
+A = phi * r**2
+
+print(A)
+
+#Keliling lingkarna 
+
+K = 2*phi*r
+print(K)
+
