@@ -20,7 +20,7 @@ while penghitung_percobaan < maksimal_percobaan:
     if not teks.isdigit():
         print("Input bukan merupakan angka ")
         continue
-    else : 
+    else:
         tebakan = int(teks)
     if tebakan < batas_bawah or tebakan > batas_atas:
         print("Tebakan melewati batas atas dan batas bawah!")
@@ -37,4 +37,3 @@ while penghitung_percobaan < maksimal_percobaan:
 
 if menang == False:
     print(f"Kesempatan anda habis, Jawbannya adalah {angka_rahasia}!")
-
