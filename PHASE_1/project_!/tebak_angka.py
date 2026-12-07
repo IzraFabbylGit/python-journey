@@ -11,12 +11,12 @@ maksimal_percobaan = 7
 penghitung_percobaan = 0
 
 print(
-    f"Tebak angka antara {batas_bawah}--{batas_atas}. Kamu punya {maksimal_percobaan}."
+    f"Tebak angka antara {batas_bawah}--{batas_atas}. Kamu punya {maksimal_percobaan} percobaan."
 )
 menang = False
 
 while penghitung_percobaan < maksimal_percobaan:
-    teks = input(f"Tebak {penghitung_percobaan + 1} : ").strip()
+    teks = input(f"Tebakan ke-{penghitung_percobaan + 1} : ").strip()
     if not teks.isdigit():
         print("Input bukan merupakan angka ")
         continue
