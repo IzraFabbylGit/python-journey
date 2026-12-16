@@ -4,13 +4,13 @@ dan perhitungan fraksi serta aktivitas pada (t) ke berapa sesuai dengan keingina
 
 ## Fitur   (4 menu, 1 baris per menu)
 Terdiri dari 4 menu utama yaitu : 
-  1. lihdat_daftar_isotop : menampilkan  daftar isotop yang ada pada dictionary pada P9
+  1. lihat_daftar_isotop : menampilkan  daftar isotop yang ada pada dictionary pada data dari IAEA Livechart
   2. menu_lambda : melakukan perhitungan pada konstanta peluruhan pada tiap radioisotop yang dipilih
-  3. menu_aktivitas : melakukan perhitungan atas aktivitas radioisotop terpilih pada (t) yang diinginkan
+  3. menu_aktivitas : melakukan perhitungan atas aktivitas radioisotop terpilih pada (t) yang diinginkan. (Asumsi 1 tahun = 365.25)
   4. menu_waktu_fraksi : melakukan perhitungan pada "kapan" fraksi yang diinginkan itu tercapai 
 
 ## Cara menjalankan 
-ketik main() maka program akan jalan dan tinggal run code nya
+jalankan file P13_Last_Project maka program akan berjalan. 
 
 ## Contoh output   (tempel 1 contoh nyata, misal menu 3 I-131)
   Silahkan Pilih Angka Pada Menu untuk melanjutkan : 3
