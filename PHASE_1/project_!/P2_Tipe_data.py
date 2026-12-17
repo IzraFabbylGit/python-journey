@@ -32,16 +32,16 @@ print(type(10 // 4))
 print(10 // 4)
 
 #Tebakan = int
-print(type(10 % 4))
-print(10 % 4)
+print(type(-9 % 4))
+print(-9 % 4)
 
 #Tebakan = int
 print(type(int("7") + 1))
 print(int("7") + 1)
 
 #Tebakan = int
-print(type(-7 //  2))
-print(-7 // 2)
+print(type(-9 //  4))
+print(-9 // 4)
 
 #Tebakan = int
 print(type(-7 % 3))

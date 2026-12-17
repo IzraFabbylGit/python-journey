@@ -41,3 +41,4 @@ varians = jumlah_kuadrat/(len(data_uji)-1)
 simpangan_baku = math.sqrt(varians)
 print(f"{simpangan_baku:.3f}")
 print(f"{statistics.stdev(data_uji)}")
+
