@@ -1,0 +1,1 @@
+print(tingkat_aktivitas(-1))
