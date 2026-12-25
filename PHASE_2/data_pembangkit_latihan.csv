@@ -1,0 +1,14 @@
+nama,jenis,kapasitas_mw,produksi_gwh,tahun
+PLTU Alpha,batubara,660,4200,2023
+PLTU Beta,batubara,1000,6100,2023
+PLTGU Gamma,gas,500,2300,2023
+PLTGU Delta,gas,750,3100,2023
+PLTA Epsilon,air,250,1100,2023
+PLTA Zeta,air,180,780,2023
+PLTP Eta,panas bumi,110,820,2023
+PLTP Theta,panas bumi,60,430,2023
+PLTS Iota,surya,50,75,2023
+PLTB Kappa,angin,75,190,2023
+PLTD Lambda,diesel,,45,2023
+PLTU Mu,batubara,abc,900,2023
+PLTS Nu,surya,20,-5,2023
